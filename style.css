@@ -1178,7 +1178,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; color: 
   display: flex;
   gap: var(--s3);
   width: max-content;
-  animation: bookMarquee 30s linear infinite;
+  animation: bookMarquee 35s linear infinite;
 }
 
 .books-shelf:hover { animation-play-state: paused; }
